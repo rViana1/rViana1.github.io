@@ -195,7 +195,7 @@ class PortfolioContentTests(unittest.TestCase):
 
     def test_required_collections_are_bilingual_and_have_no_empty_cards(self):
         expected = {
-            "_experience": {"medana-ai", "screen-printing", "hockey-coach"},
+            "_experience": {"ict-teacher", "medana-ai", "screen-printing", "hockey-coach"},
             "_education": {"masters-informatics", "computer-engineering", "programming-technician", "python-iefp"},
             "_projects": {"codelp", "bionic-hand", "medcalc"},
             "_hobbies": {"roller-hockey"},
