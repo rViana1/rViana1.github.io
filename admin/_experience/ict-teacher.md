@@ -11,7 +11,7 @@ summary:
 start: "2026-11"
 end: "2026-12"
 order: 0
-tech: [Python, Excel]
+tech: [Python, Excel, Word]
 highlights:
   - en: Teaching ICT and computer applications, including introductory Python programming.
     pt: Lecionação de TIC e aplicações informáticas, incluindo introdução à programação em Python.
