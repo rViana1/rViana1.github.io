@@ -3,11 +3,11 @@ title:
   en: Agrupamento de Escolas Miguel Torga
   pt: Agrupamento de Escolas Miguel Torga
 subtitle:
-  en: ICT Teacher
-  pt: Professor de TIC
+  en: ICT and Computer Applications Teacher
+  pt: Professor de TIC e Aplicações Informáticas
 summary:
-  en: Teaching ICT and computer applications, preparing learning materials and maintaining classroom computer hardware.
-  pt: Lecionação de TIC e aplicações informáticas, preparação de materiais e manutenção do hardware dos computadores da sala de aula.
+  en: ICT and computer applications teacher, responsible for preparing learning materials and maintaining classroom computer hardware.
+  pt: Professor de TIC e Aplicações Informáticas, responsável pela preparação de materiais e pela manutenção e melhoria dos computadores da sala de aula.
 start: "2026-11"
 end: "2026-12"
 order: 0
