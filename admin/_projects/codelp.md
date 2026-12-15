@@ -6,8 +6,8 @@ subtitle:
   en: Repository understanding tool · In development
   pt: Ferramenta de compreensão de repositórios · Em desenvolvimento
 summary:
-  en: A software project that turns Python repositories into navigable knowledge, with persistent history, incremental analysis and traceable retrieval.
-  pt: Projeto de software que transforma repositórios Python em conhecimento navegável, com histórico persistente, análise incremental e pesquisa rastreável.
+  en: A platform in development that analyses Python repositories and lets users explore code, dependencies and history through search, an API and a visual interface.
+  pt: Plataforma em desenvolvimento que analisa repositórios Python e permite explorar o código, as dependências e o histórico através de pesquisa, API e uma interface visual.
 order: 1
 project_order: 2
 status: active
