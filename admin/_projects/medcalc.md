@@ -6,8 +6,8 @@ subtitle:
   en: Medication management app · In development
   pt: Aplicação de gestão de medicação · Em desenvolvimento
 summary:
-  en: A personal app for tracking medication, stock and estimated replenishment, with a plan to help spread purchases over time.
-  pt: Aplicação pessoal para acompanhar medicação, stock e reposições estimadas, com um plano para ajudar a distribuir compras ao longo do tempo.
+  en: A personal app in development for organising medication, logging doses and purchases, tracking stock and planning medication replenishment.
+  pt: Aplicação pessoal em desenvolvimento para organizar a medicação, registar tomas e compras, acompanhar o stock e planear a reposição dos medicamentos.
 order: 3
 project_order: 4
 status: active
