@@ -16,15 +16,18 @@
     en: Programming and interfaces
     pt: Programação e interfaces
   evidence:
-    en: Academic learning and project experience.
-    pt: Aprendizagem académica e experiência em projetos.
+    en: Skills acquired and developed through academic work and personal projects.
+    pt: Conhecimentos adquiridos e desenvolvidos em contexto académico e em projetos pessoais.
   items:
     - name: Java
     - name: C#
     - name: C
     - name: JavaScript
+    - name: TypeScript
     - name: React
     - name: React Native
+    - name: Flutter
+    - name: Dart
     - name: HTML
     - name: CSS
 - group:

@@ -242,7 +242,7 @@ class PortfolioContentTests(unittest.TestCase):
         self.assertEqual({
             "Java", "C#", "C", "JavaScript", "SQL", "Python", "Pandas", "regex", "OCR", "ETL",
             "CSV/JSON", "AWS Bedrock/LLM evaluation", "React", "React Native", "HTML", "CSS", "Git",
-            "Linux", "MySQL", "MongoDB", "Codex",
+            "Linux", "MySQL", "MongoDB", "Codex", "TypeScript", "Flutter", "Dart",
         }, {item["name"] for group in skills for item in group["items"]})
         for group in skills:
             self.bilingual(group["group"])
