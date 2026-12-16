@@ -243,7 +243,7 @@ class PortfolioContentTests(unittest.TestCase):
             "Java", "C#", "C", "JavaScript", "SQL", "Python", "Pandas", "regex", "OCR", "ETL",
             "CSV/JSON", "AWS Bedrock", "Language model evaluation", "Prompt optimisation", "Tesseract",
             "pytesseract", "PyMuPDF", "pdf2image", "React", "React Native", "HTML", "CSS", "Git",
-            "Linux", "MySQL", "MongoDB", "Codex", "TypeScript", "Flutter", "Dart",
+            "Linux", "MySQL", "MongoDB", "Codex", "TypeScript", "Flutter", "Dart", "FastAPI", "Pydantic", "pytest",
         }, {item["name"] for group in skills for item in group["items"]})
         for group in skills:
             self.bilingual(group["group"])
