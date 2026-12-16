@@ -1,1 +1,1 @@
-<li class="skill"><span class="skill-dot" aria-hidden="true"></span>{{ include.s.name | escape }}</li>
+<li class="skill"><span class="skill-dot" aria-hidden="true"></span>{% if include.s.label %}{% include i18n.html en=include.s.label.en pt=include.s.label.pt %}{% else %}{{ include.s.name | escape }}{% endif %}</li>

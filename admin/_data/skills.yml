@@ -2,8 +2,8 @@
     en: Data engineering
     pt: Engenharia de dados
   evidence:
-    en: Applied during the Medana.ai internship.
-    pt: Aplicação durante o estágio na Medana.ai.
+    en: Skills applied to clinical document processing and validation during the Medāna.ai internship.
+    pt: Conhecimentos aplicados no processamento e validação de documentação clínica durante o estágio na Medāna.ai.
   items:
     - name: Python
     - name: Pandas
@@ -11,7 +11,19 @@
     - name: OCR
     - name: ETL
     - name: CSV/JSON
-    - name: AWS Bedrock/LLM evaluation
+    - name: Tesseract
+    - name: pytesseract
+    - name: PyMuPDF
+    - name: pdf2image
+    - name: AWS Bedrock
+    - name: Language model evaluation
+      label:
+        en: Language model evaluation
+        pt: Avaliação de modelos de linguagem
+    - name: Prompt optimisation
+      label:
+        en: Prompt optimisation
+        pt: Otimização de prompts
 - group:
     en: Programming and interfaces
     pt: Programação e interfaces

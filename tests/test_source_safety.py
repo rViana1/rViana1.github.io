@@ -241,12 +241,16 @@ class PortfolioContentTests(unittest.TestCase):
         skills = self.yaml(self.root / "admin/_data/skills.yml")
         self.assertEqual({
             "Java", "C#", "C", "JavaScript", "SQL", "Python", "Pandas", "regex", "OCR", "ETL",
-            "CSV/JSON", "AWS Bedrock/LLM evaluation", "React", "React Native", "HTML", "CSS", "Git",
+            "CSV/JSON", "AWS Bedrock", "Language model evaluation", "Prompt optimisation", "Tesseract",
+            "pytesseract", "PyMuPDF", "pdf2image", "React", "React Native", "HTML", "CSS", "Git",
             "Linux", "MySQL", "MongoDB", "Codex", "TypeScript", "Flutter", "Dart",
         }, {item["name"] for group in skills for item in group["items"]})
         for group in skills:
             self.bilingual(group["group"])
             self.bilingual(group["evidence"])
+            for item in group["items"]:
+                if "label" in item:
+                    self.bilingual(item["label"])
         languages = self.yaml(self.root / "admin/_data/languages.yml")
         self.assertEqual(["Portuguese", "English"], [item["name"]["en"] for item in languages])
         self.assertEqual("Native", languages[0]["level"]["en"])
