@@ -3,7 +3,7 @@ url: "https://rviana1.github.io"
 baseurl: ""
 timezone: Europe/Lisbon
 lang: en
-last_updated: "2026-12-14"
+last_updated: "2026-12-17"
 
 collections_dir: admin
 data_dir: admin/_data
