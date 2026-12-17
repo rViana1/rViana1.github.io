@@ -23,6 +23,11 @@ highlights:
     pt: Sugere datas de compra e custos estimados para ajudar a distribuir despesas ao longo do tempo.
   - en: Stores data locally and supports manual JSON import and export.
     pt: Guarda dados localmente e permite importar e exportar ficheiros JSON manualmente.
+links:
+  - label:
+      en: Source code on GitHub
+      pt: Código-fonte no GitHub
+    url: https://github.com/rViana1/Med_Calc
 ---
 ## How it works
 
