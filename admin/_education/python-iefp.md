@@ -3,20 +3,20 @@ title:
   en: Python training
   pt: Formação em Python
 subtitle:
-  en: IEFP
-  pt: IEFP
+  en: IEFP · 2023
+  pt: IEFP · 2023
 summary:
-  en: Supplementary Python training through IEFP.
-  pt: Formação complementar em Python através do IEFP.
+  en: Supplementary training focused on Python programming.
+  pt: Formação complementar dedicada à programação em Python.
 order: 3
 tags: [course]
 tech: [Python]
 highlights:
-  - en: Further training focused on Python.
-    pt: Formação complementar centrada em Python.
+  - en: Training completed in 2023.
+    pt: Formação realizada em 2023.
 ---
-I undertook supplementary training in Python through IEFP. This training complements my academic education and my practical use of the language.
+I undertook supplementary Python training through IEFP in 2023, continuing to develop my programming knowledge.
 
 <!--pt-->
 
-Realizei formação complementar em Python através do IEFP. Esta formação complementa o meu percurso académico e a utilização prática da linguagem.
+Realizei uma formação complementar em Python através do IEFP em 2023, dando continuidade ao desenvolvimento dos meus conhecimentos de programação.
